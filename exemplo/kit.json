@@ -1,0 +1,26 @@
+{
+  "days": 7,
+  "abroad": true,
+  "driving": false,
+  "hiking": true,
+  "items": [
+    {
+      "name": "offline-map-city",
+      "category": "maps",
+      "sizeMb": 240,
+      "ready": true
+    },
+    {
+      "name": "passport-scan",
+      "category": "documents",
+      "sizeMb": 4,
+      "ready": true
+    },
+    {
+      "name": "phrase-pack",
+      "category": "translations",
+      "sizeMb": 18,
+      "ready": false
+    }
+  ]
+}
